@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+dist/
+
+# SQLite temp files
+data/josaa.sqlite-shm
+data/josaa.sqlite-wal
+
+# Large files (tracked via compressed .gz instead)
+data/josaa.sqlite
+ml/josaa_predictor_model.cbm
+josaa_database_v3.json
+
+# OS files
+.DS_Store
+Thumbs.db
