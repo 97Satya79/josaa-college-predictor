@@ -71,6 +71,13 @@ app.get("/api/stats", (_req, res) => {
   res.json({ total, byType });
 });
 
+app.get("/api/debug-env", (req, res) => {
+  res.json({
+    ML_SERVICE_URL: process.env.ML_SERVICE_URL,
+    keys: Object.keys(process.env).filter(k => k.includes("ML") || k.includes("SERVICE"))
+  });
+});
+
 app.get("/api/predict", async (req, res) => {
   const rank = Number(req.query.rank);
   const instituteType = String(req.query.instituteType || "");
