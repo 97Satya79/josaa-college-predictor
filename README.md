@@ -1,6 +1,4 @@
-Here is a comprehensive `README.md` template tailored for your **JoSAA College Predictor** project. You can copy this code block and paste it directly into the GitHub editor you currently have open.
 
-```markdown
 # 🎓 JoSAA College Predictor
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
@@ -91,6 +89,4 @@ Project Link: [https://github.com/97Satya79/josaa-college-predictor](https://git
 
 LIVE LINK : https://josaa-college-predictor-1-uft4.onrender.com/
 
-```
 
-```
