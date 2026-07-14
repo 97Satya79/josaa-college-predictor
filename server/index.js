@@ -254,6 +254,9 @@ app.get("/api/predict", async (req, res) => {
 
   } catch (error) {
     console.error("⚠️ AI Microservice failed. Falling back to standard pure-SQL results:", error.message);
+    if (error.cause) {
+      console.error("Fetch failure cause:", error.cause);
+    }
 
     // --- FALLBACK: If Python is offline, the app still works perfectly ---
     res.json({
